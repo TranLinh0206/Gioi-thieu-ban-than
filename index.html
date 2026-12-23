@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giới thiệu bản thân - Trần Hà Linh</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: #222;
+      background-color: #f4f6f9;
+      padding: 16px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 28px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    }
+
+    header {
+      text-align: center;
+      border-bottom: 2px solid #e2e8f0;
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+    }
+
+    header img {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #1f3a5f;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      color: #1f3a5f;
+      font-size: 28px;
+      margin-bottom: 6px;
+    }
+
+    h2 {
+      color: #1f3a5f;
+      font-size: 20px;
+      margin-top: 24px;
+      margin-bottom: 10px;
+      border-left: 4px solid #1f3a5f;
+      padding-left: 10px;
+    }
+
+    p {
+      margin-bottom: 10px;
+    }
+
+    ul {
+      margin-left: 22px;
+      margin-bottom: 12px;
+    }
+
+    li {
+      margin-bottom: 4px;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin-bottom: 16px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 420px;
+    }
+
+    th, td {
+      border: 1px solid #cbd5e1;
+      padding: 10px 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #1f3a5f;
+      color: #ffffff;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f8fafc;
+    }
+
+    a {
+      color: #1d4ed8;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 10px;
+    }
+
+    label {
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      font-size: 15px;
+      font-family: inherit;
+    }
+
+    button {
+      width: fit-content;
+      background-color: #1f3a5f;
+      color: #ffffff;
+      border: none;
+      padding: 10px 22px;
+      border-radius: 6px;
+      font-size: 15px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #162b47;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 28px;
+      padding-top: 14px;
+      border-top: 1px solid #e2e8f0;
+      font-size: 14px;
+      color: #555;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 10px;
+      }
+      .container {
+        padding: 18px;
+      }
+      h1 {
+        font-size: 22px;
+      }
+      h2 {
+        font-size: 18px;
+      }
+      button {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="https://via.placeholder.com/150" alt="Ảnh đại diện của Trần Hà Linh">
+      <h1>Trần Hà Linh</h1>
+      <p>Sinh viên lớp CNTT2 – Khóa K67 | Trường Đại học Giao thông Vận tải</p>
+    </header>
+
+    <main>
+      <section>
+        <h2>Giới thiệu bản thân</h2>
+        <p>
+          Xin chào, mình là <strong>Trần Hà Linh</strong> (MSSV: 261231582), hiện đang học chuyên ngành
+          Công nghệ thông tin tại Trường Đại học Giao thông Vận tải. Mình yêu thích lập trình web,
+          tìm hiểu về mạng máy tính và các công cụ hỗ trợ học tập hiện đại.
+        </p>
+      </section>
+
+      <section>
+        <h2>Kỹ năng & Sở thích</h2>
+        <ul>
+          <li>Ngôn ngữ đang học: C/C++, HTML5, CSS3</li>
+          <li>Công cụ: Git, GitHub, Cisco Packet Tracer</li>
+          <li>Sở thích: Giải bài tập thuật toán, đọc tài liệu công nghệ và xem phim</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Thông tin học tập</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Học phần / Hạng mục</th>
+                <th>Nội dung chính</th>
+                <th>Trạng thái</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Nhập môn ngành CNTT</td>
+                <td>Định hướng nghề nghiệp, mạng máy tính, HTML/CSS</td>
+                <td>Đang học</td>
+              </tr>
+              <tr>
+                <td>Lập trình cơ bản</td>
+                <td>Tư duy thuật toán, biến, hàm, mảng</td>
+                <td>Đang học</td>
+              </tr>
+              <tr>
+                <td>Tiếng Anh chuyên ngành</td>
+                <td>Đọc hiểu tài liệu kỹ thuật</td>
+                <td>Đang rèn luyện</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section>
+        <h2>Liên kết hữu ích</h2>
+        <ul>
+          <li><a href="https://github.com/" target="_blank" rel="noopener">Trang GitHub cá nhân (thay bằng link thật của bạn)</a></li>
+          <li><a href="https://www.utc.edu.vn/" target="_blank" rel="noopener">Cổng thông tin Trường Đại học Giao thông Vận tải</a></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Liên hệ với mình</h2>
+        <form action="#" method="post" onsubmit="alert('Cảm ơn bạn đã gửi lời nhắn! (Form mẫu tĩnh)'); return false;">
+          <div>
+            <label for="name">Họ và tên:</label>
+            <input type="text" id="name" name="name" placeholder="Nhập họ tên của bạn" required>
+          </div>
+          <div>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+          </div>
+          <div>
+            <label for="message">Lời nhắn:</label>
+            <textarea id="message" name="message" rows="4" placeholder="Nhập nội dung cần trao đổi..." required></textarea>
+          </div>
+          <button type="submit">Gửi liên hệ</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Trần Hà Linh – Bài thực hành 4 (Phần B1: GitHub Pages)</p>
+    </footer>
+  </div>
+</body>
+</html>
